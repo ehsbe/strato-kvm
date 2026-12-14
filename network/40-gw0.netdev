@@ -1,0 +1,8 @@
+[NetDev]
+Name=gw0
+Kind=macvlan
+#MACAddress=00:01:01:18:19:00
+MACAddress=03:02:cd:12:78:bc
+
+[MACVLAN]
+Mode=bridge

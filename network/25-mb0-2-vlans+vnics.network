@@ -1,0 +1,15 @@
+# 25-mb0-2-vlans+vnics.network
+[Match]
+Name=mb0
+Name=ens6
+
+[Link]
+ARP=false
+
+[Network]
+LinkLocalAddressing=no
+LLMNR=false
+IPv6AcceptRA=no
+LLDP=no
+MACVLAN=gw0
+DHCP=no

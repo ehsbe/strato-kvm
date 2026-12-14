@@ -1,0 +1,42 @@
+# 40-gw0.network
+[Match]
+Name=gw0
+
+[Network]
+LinkLocalAddressing=no
+LLMNR=false
+IPv6AcceptRA=no
+LLDP=yes
+EmitLLDP=nearest-bridge
+Address=217.160.18.221/32
+#Domains=
+DNS=212.227.123.16 212.227.123.17  2001:8d8:fe:53:72ec::1 2001:8d8:fe:53:72ec::2
+
+[Route]
+Destination=217.160.18.1/32
+Scope=link
+
+[Route]
+Destination=0.0.0.0/0
+Gateway=217.160.18.1
+GatewayOnLink=yes
+
+# ALTERNATIV zu static IP oben:
+#[DHCP]
+#ClientIdentifier=mac
+#RouteMetric=100
+#UseMTU=true
+
+# IPv4, only:
+#[Network]
+#DHCP=ipv4
+#LinkLocalAddressing=no
+#LLMNR=false
+#IPv6AcceptRouterAdvertisements=no
+#KeepConfiguration=true
+#
+# OR both: IPv4 and ipv6
+#[Network]
+#DHCP=yes
+#LinkLocalAddressing=ipv6
+#KeepConfiguration=true

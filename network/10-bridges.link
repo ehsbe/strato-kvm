@@ -1,0 +1,8 @@
+# 10-bridges.link
+# Fix NO-CARRIER problem for etherstubs
+[Match]
+Type=bridge
+
+[Link]
+MACAddressPolicy=none
+

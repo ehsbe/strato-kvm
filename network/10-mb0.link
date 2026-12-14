@@ -1,0 +1,10 @@
+# 10-mb0.link
+[Match]
+Path=pci-0000:00:06.0
+#Driver=virtio_net
+#MACAddress=03:02:cd:12:78:bc
+
+[Link]
+Name=mb0
+#MACAddressPolicy=persistent
+MACAddress=00:01:01:18:19:00

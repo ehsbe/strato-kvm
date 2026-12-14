@@ -1,0 +1,39 @@
+#	default: server
+C_TYPE='server'
+#	default: uname -n
+C_NAMESHORT=gw
+#	default: ''
+C_CONS='tty1'
+#	default: '00:01:01'
+S_MACPREFIX=
+#	default: false
+S_IPFNOW='true'
+#	default: false
+S_IPV6=false
+#	default: ''
+S_NTP_SERVERS=
+#	default: ''
+S_BACKUP_SERVERS=''
+#	default: ''
+S_SNMPHOSTS=''
+#	default: 0/0
+S_ADMINHOSTS=
+#	default: ''
+S_NFSSERVERS=
+#	default: ''
+S_DOMAIN=''
+
+# ip a
+S_NETMASK='/32'
+
+# networkctl status gw0
+#	Address:
+C_IP='217.150.18.221'
+#	Gateway:
+S_DEFROUTER='217.150.18.1'
+#	Search Domains:
+S_SEARCHDOMAINS=''
+#	DNS:
+S_DNS_SERVERS='212.227.123.16 212.227.123.17 2001:8d8:fe:53:72ec::1 2001:8d8:fe:53:72ec::2'
+#	Hardware Address:
+C_MAC=
