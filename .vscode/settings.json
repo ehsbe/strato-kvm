@@ -1,0 +1,13 @@
+{
+	"markdown.preview.doubleClickToSwitchToEditor": true,
+	"markdownlint.config": {
+		"spaces_per_tab": 4,
+		"code_blocks": false,
+		"MD010": false,
+		"MD012": {
+			"maximum": 2
+		}
+	},
+	"rewrap.wrappingColumn": 80,
+	"rewrap.reformat": true,
+}
